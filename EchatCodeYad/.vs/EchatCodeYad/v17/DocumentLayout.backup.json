@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\enums\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\enums\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\entities\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\entities\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\entities\\users\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\entities\\users\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\entities\\roles\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\entities\\roles\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\datalayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\datalayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\entities\\roles\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\entities\\roles\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\entities\\chats\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\entities\\chats\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\entities\\chats\\chatgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\entities\\chats\\chatgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\datalayer\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D78323-C350-49C6-808D-563AD8C24727}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3031CF95-CFA7-4A3E-A949-37AF3F260BC3}|CoreLayer\\CoreLayer.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\echatcodeyad\\corelayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3031CF95-CFA7-4A3E-A949-37AF3F260BC3}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Users\\UserRole.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Entities\\Users\\UserRole.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Users\\UserRole.cs",
+              "RelativeToolTip": "DataLayer\\Entities\\Users\\UserRole.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:31:19.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RolePermission.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Roles\\RolePermission.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Entities\\Roles\\RolePermission.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Roles\\RolePermission.cs",
+              "RelativeToolTip": "DataLayer\\Entities\\Roles\\RolePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:27:27.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Permission.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Enums\\Permission.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Enums\\Permission.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Enums\\Permission.cs",
+              "RelativeToolTip": "DataLayer\\Enums\\Permission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:26:08.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataLayer",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\DataLayer.csproj",
+              "RelativeDocumentMoniker": "DataLayer\\DataLayer.csproj",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\DataLayer.csproj",
+              "RelativeToolTip": "DataLayer\\DataLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T11:25:24.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Roles\\Role.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Entities\\Roles\\Role.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Roles\\Role.cs",
+              "RelativeToolTip": "DataLayer\\Entities\\Roles\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:21:44.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Chats\\Chat.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Entities\\Chats\\Chat.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Chats\\Chat.cs",
+              "RelativeToolTip": "DataLayer\\Entities\\Chats\\Chat.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:05:57.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Users\\User.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Entities\\Users\\User.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Users\\User.cs",
+              "RelativeToolTip": "DataLayer\\Entities\\Users\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:03:18.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Class1.cs",
+              "RelativeToolTip": "DataLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:59:03.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatGroup.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Chats\\ChatGroup.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Entities\\Chats\\ChatGroup.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\Chats\\ChatGroup.cs",
+              "RelativeToolTip": "DataLayer\\Entities\\Chats\\ChatGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:09:37.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\DataLayer\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "DataLayer\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:01:35.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\CoreLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "CoreLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\EchatCodeYad\\CoreLayer\\Class1.cs",
+              "RelativeToolTip": "CoreLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:58:18.914Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

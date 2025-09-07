@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Echat", "Echat\Echat.csproj", "{86CF99EA-ADA7-4E54-8338-536F6FEA0C9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreLayer", "CoreLayer\CoreLayer.csproj", "{3031CF95-CFA7-4A3E-A949-37AF3F260BC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataLayer", "DataLayer\DataLayer.csproj", "{62D78323-C350-49C6-808D-563AD8C24727}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86CF99EA-ADA7-4E54-8338-536F6FEA0C9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86CF99EA-ADA7-4E54-8338-536F6FEA0C9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86CF99EA-ADA7-4E54-8338-536F6FEA0C9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86CF99EA-ADA7-4E54-8338-536F6FEA0C9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3031CF95-CFA7-4A3E-A949-37AF3F260BC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3031CF95-CFA7-4A3E-A949-37AF3F260BC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3031CF95-CFA7-4A3E-A949-37AF3F260BC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3031CF95-CFA7-4A3E-A949-37AF3F260BC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62D78323-C350-49C6-808D-563AD8C24727}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62D78323-C350-49C6-808D-563AD8C24727}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62D78323-C350-49C6-808D-563AD8C24727}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62D78323-C350-49C6-808D-563AD8C24727}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6EEA8D62-7762-4BAB-A52E-2E107CF7504D}
+	EndGlobalSection
+EndGlobal
